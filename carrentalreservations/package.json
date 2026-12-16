@@ -1,0 +1,33 @@
+{
+  "name": "carrentalreservations",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An independent travel intermediary and reservation assistance service helping travelers arrange car-rental reservations through applicable third-party rental providers.",
+  "main": "src/main.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "car rental",
+    "travel",
+    "reservation",
+    "intermediary"
+  ],
+  "author": "[YOUR NAME]",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
