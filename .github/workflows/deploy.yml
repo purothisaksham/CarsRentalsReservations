@@ -17,6 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: carrentalreservations
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -26,9 +29,10 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: carrentalreservations/package-lock.json
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build
         run: npm run build
@@ -36,7 +40,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: carrentalreservations/dist
 
   deploy:
     environment:
